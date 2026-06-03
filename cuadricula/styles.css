@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 40px;
+}
+
+.cuadricula {
+    display: grid;
+    grid-template-columns: repeat(7, 70px);
+    grid-template-rows: repeat(5, 70px);
+    gap: 0;
+    justify-content: center;
+}
+
+.cuadricula div {
+    width: 70px;
+    height: 70px;
+}
+
+.negro {
+    background-color: black;
+}
